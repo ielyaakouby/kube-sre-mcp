@@ -6,7 +6,7 @@ module github.com/ielyaakouby/kube-sre-mcp
 go 1.26.6
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/prometheus/client_golang v1.25.0
 	k8s.io/api v0.31.14
 	k8s.io/apimachinery v0.31.14
